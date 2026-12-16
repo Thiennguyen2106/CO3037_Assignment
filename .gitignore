@@ -1,0 +1,7 @@
+.venv/
+.venv-1/
+__pycache__/
+*.pyc
+*.pdf
+dashboard.json
+Root_Rule_Chain_Fixed.json
