@@ -46,12 +46,15 @@ TV1_Kitchen_Sensor_Node/
 ├── include/
 │   ├── config.h            # Cấu hình GPIO, thanh ghi Modbus, Wi-Fi SoftAP, MAC TV3, MOCK_MODE
 │   ├── protocol.h          # Khai báo SensorPacket (12B), AckStatusPacket (2B) & SystemState
+│   ├── sensor_manager.h    # Header giao tiếp cảm biến Modbus RTU RS485 & MQ ADC1
+│   ├── espnow_comm.h       # Header giao tiếp không dây ESP-NOW 2 chiều
+│   ├── web_server.h        # Header Wi-Fi SoftAP, mDNS & HTTP Web Server
 │   └── web_ui.h            # Giao diện HTML/CSS/JS tối giản lưu trong Flash (PROGMEM)
 ├── src/
 │   ├── main.cpp            # Khởi tạo hệ thống & vòng lặp điều phối non-blocking (millis)
-│   ├── sensor_manager.h/.cpp # Modbus RTU RS485 (CRC16) + Moving Average ADC1 cho MQ
-│   ├── espnow_comm.h/.cpp  # Truyền nhận ESP-NOW 2 chiều an toàn đa nhân (portMUX spinlock)
-│   └── web_server.h/.cpp   # Wi-Fi SoftAP + mDNS + các REST API JSON không cấp phát động
+│   ├── sensor_manager.cpp  # Modbus RTU RS485 (CRC16) + Moving Average ADC1 cho MQ
+│   ├── espnow_comm.cpp     # Truyền nhận ESP-NOW 2 chiều an toàn đa nhân (portMUX spinlock)
+│   └── web_server.cpp      # Wi-Fi SoftAP + mDNS + các REST API JSON không cấp phát động
 └── README.md               # Tài liệu hướng dẫn cài đặt, đấu dây và kiểm thử
 ```
 
