@@ -27,7 +27,8 @@ import numpy as np
 
 SEED = 2026
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-HEADER_PATH = os.path.join(BASE_DIR, "safety_fusion_model.h")
+FIRMWARE_INCLUDE_DIR = os.path.normpath(os.path.join(BASE_DIR, "..", "firmware", "include"))
+HEADER_PATH = os.path.join(FIRMWARE_INCLUDE_DIR, "safety_fusion_model.h")
 REPORT_PATH = os.path.join(BASE_DIR, "dataset_tinyml", "fusion_evaluation_report.json")
 
 CLASSES = ["SAFE", "SUSPECT", "WARNING", "CRITICAL"]

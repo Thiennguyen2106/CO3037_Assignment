@@ -32,7 +32,8 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATASET_ROOT = os.path.join(BASE_DIR, "dataset_tinyml")
 CLEAN_DIR = os.path.join(DATASET_ROOT, "clean_dataset")
 META_CSV_PATH = os.path.join(DATASET_ROOT, "dataset_metadata.csv")
-MODEL_HEADER_PATH = os.path.join(BASE_DIR, "yolo_uno_audio_model.h")
+FIRMWARE_INCLUDE_DIR = os.path.normpath(os.path.join(BASE_DIR, "..", "firmware", "include"))
+MODEL_HEADER_PATH = os.path.join(FIRMWARE_INCLUDE_DIR, "yolo_uno_audio_model.h")
 REPORT_JSON_PATH = os.path.join(DATASET_ROOT, "evaluation_report.json")
 
 
