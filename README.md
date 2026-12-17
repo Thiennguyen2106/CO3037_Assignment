@@ -1,4 +1,4 @@
-# CO3037 IoT Assignment – Smart Dorm Kitchen Safety & Gas Leak Monitor (Member 2)
+# CO3037 IoT Assignment – Smart Dorm Kitchen Safety & Gas Leak Monitor
 
 Local IoT Gateway, CoreIOT Cloud Integration, and Gemini LLM Virtual Assistant (**T08, T11, T12, T13, N01**).
 
