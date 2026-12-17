@@ -18,7 +18,7 @@ python -m venv .venv
 pip install -r requirements.txt
 
 cd gateway
-$env:SERIAL_PORT="COM9"
+$env:SERIAL_PORT="COM<COM_ID>"
 $env:COREIOT_TOKEN="<YOUR_COREIOT_ACCESS_TOKEN>"
 $env:GEMINI_API_KEY="<YOUR_GEMINI_API_KEY>"
 $env:TELEGRAM_BOT_TOKEN="<YOUR_TELEGRAM_BOT_TOKEN>"
